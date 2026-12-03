@@ -1,4 +1,4 @@
-const campos = ['codigo', 'nombres', 'apellidos', 'correo', 'carrera'];
+const campos = ['codigo', 'nombres', 'apellidos', 'correo', 'carrera', 'semestre'];
 const form = document.getElementById('form');
 const mensaje = document.getElementById('mensaje');
 const buscar = document.getElementById('buscar');

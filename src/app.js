@@ -1,7 +1,7 @@
 const express = require('express');
 const path = require('path');
 
-const CAMPOS = ['codigo', 'nombres', 'apellidos', 'correo', 'carrera'];
+const CAMPOS = ['codigo', 'nombres', 'apellidos', 'correo', 'carrera', 'semestre'];
 const REGEX_CORREO = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function crearApp() {

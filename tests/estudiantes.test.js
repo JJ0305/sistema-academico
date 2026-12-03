@@ -6,7 +6,8 @@ const estudiante = {
   nombres: 'Ana María',
   apellidos: 'Torres Díaz',
   correo: 'ana.torres@universidad.edu.pe',
-  carrera: 'Ingeniería de Software'
+  carrera: 'Ingeniería de Software',
+  semestre: '5'
 };
 
 describe('API de estudiantes', () => {
@@ -81,4 +82,11 @@ describe('API de estudiantes', () => {
     const res = await request(app).get('/health');
     expect(res.body.estado).toBe('ok');
   });
+
+  test('rechaza un estudiante sin semestre', async () => {
+    const res = await request(app)
+        .post('/api/estudiantes')
+        .send({ ...estudiante, semestre: '' });
+    expect(res.status).toBe(400);
+    });
 });
